@@ -1,0 +1,8 @@
+com.csci.tax_docs_portal
+com.csci.tax_docs_portal.auth
+com.csci.tax_docs_portal.config
+com.csci.tax_docs_portal.controller
+com.csci.tax_docs_portal.entity
+com.csci.tax_docs_portal.mapper
+com.csci.tax_docs_portal.repository
+com.csci.tax_docs_portal.service
