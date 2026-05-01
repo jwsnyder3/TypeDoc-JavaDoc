@@ -1270,3 +1270,154 @@ pre.snippet .highlighted {
     background-color: var(--snippet-highlight-color);
     border-radius: 10%;
 }
+
+
+/* ===== Modern Javadoc Glow-Up ===== */
+
+:root {
+    --body-font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    --code-font-family: 'JetBrains Mono', monospace;
+
+    --body-text-color: #1f2933;
+    --block-text-color: #374151;
+
+    --body-background-color: #f9fafb;
+    --section-background-color: #ffffff;
+
+    --navbar-background-color: #1e293b;
+    --navbar-text-color: #e5e7eb;
+
+    --subnav-background-color: #f1f5f9;
+
+    --selected-background-color: #3b82f6;
+    --selected-text-color: #ffffff;
+
+    --link-color: #2563eb;
+    --link-color-active: #1d4ed8;
+
+    --border-color: #e5e7eb;
+    --snippet-background-color: #111827;
+    --snippet-text-color: #e5e7eb;
+}
+
+/* General layout polish */
+body {
+    line-height: 1.6;
+    letter-spacing: 0.2px;
+}
+
+/* Smooth links */
+a {
+    transition: color 0.2s ease;
+}
+
+/* Headings feel less cramped */
+h1, h2, h3 {
+    font-weight: 600;
+    margin-top: 1.2em;
+}
+
+/* Main content spacing */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* NAVBAR upgrade */
+.top-nav {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 12px 0;
+}
+
+.top-nav a {
+    opacity: 0.85;
+}
+
+.top-nav a:hover {
+    opacity: 1;
+}
+
+/* Subnav refinement */
+.sub-nav {
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Cards for sections */
+.summary section[class$="-summary"],
+.details section[class$="-details"],
+.class-uses .detail,
+.serialized-class-details {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+    margin-bottom: 16px;
+}
+
+/* Tables feel less like Excel 97 */
+.summary-table, .details-table {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+.table-header {
+    background: #f3f4f6;
+}
+
+/* Zebra rows softer */
+.even-row-color {
+    background-color: #ffffff;
+}
+.odd-row-color {
+    background-color: #f9fafb;
+}
+
+/* Code blocks = developer candy */
+pre.snippet {
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 13px;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
+}
+
+/* Inline code */
+code {
+    background: #eef2ff;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-size: 0.9em;
+}
+
+/* Buttons feel clickable now */
+button {
+    border-radius: 6px;
+    transition: background 0.2s ease, transform 0.05s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+/* Search bar polish */
+#search-input, #page-search-input {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    padding: 6px 10px 6px 28px;
+}
+
+/* Subtle hover rows */
+.summary-table > div:hover,
+.details-table > div:hover {
+    background-color: #f1f5f9;
+}
+
+/* Deprecation warning looks like a warning */
+.deprecation-block {
+    border-left: 4px solid #f59e0b;
+    background: #fffbeb;
+}
+
+/* Preview blocks */
+.preview-block {
+    border-left: 4px solid #3b82f6;
+    background: #eff6ff;
+}
