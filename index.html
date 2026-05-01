@@ -1,13 +1,103 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Documentation Hub</title>
-  </head>
-  <body>
-    <h1>Docs</h1>
-    <ul>
-      <li><a href="./JavaDoc/javadoc/index.html">JavaDoc</a></li>
-      <li><a href="./TypeDoc/index.html">TypeDoc</a></li>
-    </ul>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Documentation Hub</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 800px;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #94a3b8;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      border-radius: 16px;
+      padding: 30px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    .emoji {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>📚 Documentation Hub</h1>
+    <p>Select a documentation set to explore</p>
+
+    <div class="grid">
+      <a class="card" href="./JavaDoc/javadoc/index.html">
+        <div class="emoji">☕</div>
+        <h2>JavaDoc</h2>
+        <p>Backend classes, APIs, and Java documentation</p>
+      </a>
+
+      <a class="card" href="./TypeDoc/frontend/index.html">
+        <div class="emoji">🟦</div>
+        <h2>TypeDoc</h2>
+        <p>Frontend TypeScript interfaces and components</p>
+      </a>
+    </div>
+
+    <footer>
+      Built with GitHub Pages
+    </footer>
+  </div>
+</body>
 </html>
